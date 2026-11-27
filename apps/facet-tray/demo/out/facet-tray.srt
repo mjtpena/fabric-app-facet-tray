@@ -1,0 +1,95 @@
+1
+00:00:03,206 --> 00:00:07,465
+Each certification exam sits as a velvet lapidary tray where
+
+2
+00:00:07,465 --> 00:00:11,156
+every skill area is a gemstone sized by exam weight.
+
+3
+00:00:11,606 --> 00:00:15,574
+Measured areas gleam with cut facets, while unmeasured
+
+4
+00:00:15,574 --> 00:00:19,396
+heavy domains stay frosted at a forty-percent prior.
+
+5
+00:00:20,411 --> 00:00:23,954
+Switching lenses moves from weighted mastery to time
+
+6
+00:00:23,954 --> 00:00:27,701
+invested, latest practice scores, and readiness checks.
+
+7
+00:00:28,151 --> 00:00:31,475
+The Readiness lens highlights any domain sitting below
+
+8
+00:00:31,475 --> 00:00:34,491
+the fifty-percent floor that blocks a Go verdict.
+
+9
+00:00:35,292 --> 00:00:38,727
+The Today panel ranks the highest-return domain to
+
+10
+00:00:38,727 --> 00:00:42,642
+study next, overdue spaced reviews, and voucher warnings.
+
+11
+00:00:43,092 --> 00:00:45,519
+Clicking the top item opens the stone
+
+12
+00:00:45,519 --> 00:00:49,652
+inspector for the frosted twenty-four-percent Lakehouse domain.
+
+13
+00:00:50,467 --> 00:00:54,156
+On the Cut list, weekly study hours allocate automatically
+
+14
+00:00:54,156 --> 00:00:58,227
+to the biggest weighted gaps in exact fifteen-minute increments.
+
+15
+00:00:58,677 --> 00:01:03,227
+Feasibility tells you immediately whether you have enough hours left before exam day.
+
+16
+00:01:04,033 --> 00:01:08,078
+In the Kiln, logging a second practice test polishes the
+
+17
+00:01:08,078 --> 00:01:12,773
+frosted stone and schedules the next spaced review automatically.
+
+18
+00:01:13,223 --> 00:01:18,163
+Scores under sixty percent return tomorrow; ninety percent and above wait fourteen days.
+
+19
+00:01:18,973 --> 00:01:23,253
+On the Glazier bench, booking an exam after your voucher
+
+20
+00:01:23,253 --> 00:01:27,303
+expiry date is blocked with both dates shown clearly.
+
+21
+00:01:28,115 --> 00:01:31,567
+The Light meter gives an honest Go or Hold verdict and
+
+22
+00:01:31,567 --> 00:01:35,658
+lets a study lead review cohort readiness and expiring vouchers.
+
+23
+00:01:36,108 --> 00:01:39,387
+Built on Microsoft Fabric Apps, Facet Tray turns
+
+24
+00:01:39,387 --> 00:01:42,598
+certification prep into a measured weekly plan.
